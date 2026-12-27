@@ -1,25 +1,11 @@
-Reflow AI · 3D Cooling Prototype
-Green AI · Waterless data-centre cooling concept
-REFLOW AI — 3D Cooling System Prototype
-An interactive cutaway of a chip-level cooling loop. Explore the cold plate, dielectric cooling-fluid circuit, ejector stage, heat-exchange coils, fans and auxiliary electric chiller.
-Concept prototype · simulated operation, not measured performance
-3D system cutawayDrag to orbit · scroll/pinch to zoom · select a component
-Blue = cooler fluid · Orange = heat path · Green = AI control
-Explode componentsLabels onReset viewAI control: ON
-Live simulation
-AI cooling controller
-Chip temperature62°C
-Computing load68%
-Outdoor air28°C
-Estimated cooling power410 W
-Selected operating mode
-01 · Air coolingLow load — fans support heat release.
-02 · Ejector-assistedModerate load — recovered heat drives the ejector stage.
-03 · Hybrid coolingHigh demand — auxiliary electric chiller assists.
-AI selects ejector-assisted cooling for the current simulated load.
-Cooling pathway
-AI chip→Cold plate→Fluid loop→Ejector→Coils + fans↺
-Explore components
-Select a labelled component in the 3D model to see its role here.
-Cool fluidHeat / vapour pathAI controlHardware
-Engineering note: the ejector/vapour stage is shown schematically. A real ejector refrigeration loop requires thermodynamic design and safe pressure-rated components. The model does not claim validated cooling capacity or energy savings.
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reflow AI | 3D Cooling Prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081522;color:#eaf5ff;font:16px Arial,sans-serif}header{padding:20px;background:#10283b}h1{margin:0 0 8px;color:#70e1c0}p{line-height:1.5}.wrap{max-width:1000px;margin:auto;padding:18px}.scene{height:440px;position:relative;overflow:hidden;border:1px solid #34536a;border-radius:18px;background:radial-gradient(ellipse at center,#1b4056,#0a1c2b 70%);perspective:900px}.floor{position:absolute;left:10%;right:10%;bottom:12%;height:100px;background:#19384a;transform:rotateX(62deg);border:1px solid #4a8295}.chip{position:absolute;left:39%;top:35%;width:22%;height:24%;background:linear-gradient(135deg,#7b8da0,#263d52);border:5px solid #9db6c8;border-radius:12px;box-shadow:0 0 25px #36c5b0;display:grid;place-items:center;font-weight:bold;text-align:center}.plate{position:absolute;left:35%;top:29%;width:30%;height:7%;background:#55b9ca;border:3px solid #b4f3ff;border-radius:8px}.pipe{position:absolute;border:8px solid #46d9b4;border-radius:30px;opacity:.9}.p1{left:16%;top:24%;width:68%;height:58%;border-left-color:transparent;border-bottom-color:transparent}.p2{left:22%;top:19%;width:56%;height:68%;border-right-color:#e9a44c;border-top-color:#e9a44c;border-left-color:transparent;border-bottom-color:transparent}.coil{position:absolute;right:8%;top:30%;width:15%;height:36%;border:5px double #f2b45d;background:repeating-linear-gradient(0deg,transparent 0 12px,#f2b45d 13px 16px)}.fan{position:absolute;right:10%;top:18%;font-size:36px}.label{position:absolute;background:#07131ddd;border:1px solid #5a8297;border-radius:8px;padding:7px;font-size:12px}.l1{left:4%;top:8%}.l2{left:4%;bottom:8%}.l3{right:4%;bottom:8%}.controls{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.controls button{background:#1d5b69;color:white;border:0;border-radius:9px;padding:12px 16px;font-weight:bold}.status{padding:14px;border-radius:12px;background:#123348;border-left:4px solid #70e1c0}small{color:#b8cedb}
+</style></head><body><header><h1>REFLOW AI — 3D Cooling Concept</h1><div>Interactive conceptual cutaway of a closed-loop, waterless cooling system</div></header>
+<main class="wrap"><p>This simplified 3D-style view illustrates the proposed heat path. It is a visual concept, not a physical or thermodynamically validated ejector system.</p>
+<div class="scene"><div class="floor"></div><div class="pipe p1"></div><div class="pipe p2"></div><div class="plate"></div><div class="chip">AI CHIP<br>HEAT SOURCE</div><div class="coil"></div><div class="fan">✺</div><div class="label l1">CLOSED-LOOP COOLING FLUID</div><div class="label l2">COLD PLATE CAPTURES CHIP HEAT</div><div class="label l3">HEAT EXCHANGER + FAN</div></div>
+<div class="controls"><button onclick="setMode('Air cooling')">Air cooling</button><button onclick="setMode('Ejector-assisted')">Ejector-assisted</button><button onclick="setMode('Hybrid cooling')">Hybrid cooling</button></div>
+<div class="status" id="status">Selected mode: Air cooling. The controller uses the fan and heat exchanger.</div>
+<p><small>Concept note: the proposed system separates the non-conductive liquid cooling loop from the ejector/vapour heat-recovery stage. Actual ejector design requires engineering validation.</small></p><p><a style="color:#70e1c0" href="./Reflow_AI_Cooling_Simulation.html">Open the cooling simulation →</a></p></main>
+<script>function setMode(m){let t=m==='Air cooling'?'The fan and heat exchanger provide the cooling path.':m==='Ejector-assisted'?'Captured heat is conceptually used to support an ejector-assisted stage.':'The concept combines ejector assistance with additional electric cooling.';document.getElementById('status').textContent='Selected mode: '+m+'. '+t}</script></body></html>
