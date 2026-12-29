@@ -63,18 +63,3 @@ The current demonstration uses synthetic data generated in the browser. No real 
 - The 3D model is conceptual. Its ejector/vapour stage is not a working pressure system. Do not connect it to pressurised equipment or treat it as engineering construction guidance.
 - A physical implementation would require detailed thermodynamic design, suitable working-fluid selection, pressure-rated components, leak protection, testing and qualified engineering review.
 
-## Repository setup
-
-To publish this project on GitHub:
-
-1. Sign in to GitHub and create a new **public** repository named `reflow-ai-cooling-prototype` (or use a private repository if your team requires it).
-2. Extract or upload all files in this folder to the repository's main branch.
-3. Confirm that `README.md`, both HTML files and `ABSTRACT.md` appear in the repository.
-4. Open the repository page and use **Add file → Upload files** if uploading through the browser.
-5. Share the repository link with your hackathon team and judges.
-
-No GitHub account or repository has been created by this package; the files are prepared for your team to publish.
-
-## Team contribution note
-
-Before submission, add your team members' names, project contact details and any required acknowledgements. Only claim physical testing or measured savings if your team has actually completed and documented those tests.
